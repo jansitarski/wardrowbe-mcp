@@ -5,7 +5,7 @@
 # compile step needs no QEMU — only the final image layer is per-platform.
 # Base images are pinned by digest (the tag is kept for readability); Dependabot
 # bumps the digest when the tag moves.
-FROM --platform=$BUILDPLATFORM golang:1.25.12@sha256:9669c2ed28435af1b8989acb9fd5235346a912016cc8b152b694a9a91dced0a6 AS build
+FROM --platform=$BUILDPLATFORM golang:1.26.6@sha256:0d1d3a794be25f809dd2cb3160d8c73276c4056a9f8242a138e908ddeee7b6b6 AS build
 ARG TARGETOS
 ARG TARGETARCH
 ARG VERSION=dev
